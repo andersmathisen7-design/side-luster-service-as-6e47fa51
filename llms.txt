@@ -1,0 +1,13 @@
+# Luster Service AS
+
+- Bransje: Snekkerarbeid
+- Sted: Gaupne
+- E-post: post@lusterservice.no
+
+## Tjenester
+
+- Snekkerarbeid: Snekkerarbeid fra Gaupne. Fortell oss om jobben, så ser vi på hva som skal til.
+
+## Om nettsiden
+
+Laget av Nettsideferdig (https://nettsideferdig.no/).
